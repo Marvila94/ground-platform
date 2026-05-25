@@ -18,6 +18,14 @@
   min-height: 100%;
 }
 
+ground-survey-header {
+  display: block;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: #fff;
+}
+
 .loading-spinner {
   align-items: center;
   display: flex;
